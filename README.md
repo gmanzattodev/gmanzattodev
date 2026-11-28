@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/giovanimanzattofurlan"><img src="https://img.shields.io/badge/LinkedIn-52665A?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/Portfolio"><img src="https://img.shields.io/badge/Meus%20reposit%C3%B3rios-252A34?style=for-the-badge" alt="Meus repositórios" /></a>
+  <a href="https://gmanzattodev.github.io/Portfolio/"><img src="https://img.shields.io/badge/Meu%20portf%C3%B3lio-252A34?style=for-the-badge" alt="Meu portfólio" /></a>
 </p>
 
 </div>
