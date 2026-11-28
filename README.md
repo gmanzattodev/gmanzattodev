@@ -23,6 +23,41 @@ Também estudo Linux e tenho interesse em explorar a integração entre interfac
 
 <br>
 
+## Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Portfolio</h3>
+<img src="https://github.com/gmanzattodev/Portfolio/raw/main/docs/capturas/bancada-esportcars.jpg" width="400" alt="Bancada do portfólio com os ingredientes de EsportCars e o carro no espaço de resultado." />
+<p>Portfólio em React com uma versão profissional e uma bancada interativa. Ao combinar os ingredientes nos espaços certos, você revela um projeto.</p>
+<p><a href="https://gmanzattodev.github.io/Portfolio/">Ver demo</a> · <a href="https://github.com/gmanzattodev/Portfolio">Ver repositório</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Marília Manzatto Furlan</h3>
+<img src="https://github.com/gmanzattodev/Mariliamanzattofurlan/raw/main/docs/capturas/pedido-revelacao.jpg" width="400" alt="Tela de revelação do site do estúdio com um pedido de 15 fotos em dois formatos." />
+<p>Site do estúdio de fotografia com galeria filtrável. Na revelação, o cliente escolhe formatos e quantidades e leva o pedido pronto para o WhatsApp.</p>
+<p><a href="https://gmanzattodev.github.io/Mariliamanzattofurlan/">Ver demo</a> · <a href="https://github.com/gmanzattodev/Mariliamanzattofurlan">Ver repositório</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>GM OS 2.0</h3>
+<img src="./assets/projetos/desktop-gm-os.jpg" width="720" alt="Área de trabalho do GM OS 2.0 com barra superior e Dock de aplicativos." />
+<p>Desktop interativo em React e GSAP, com tela de bloqueio, login demonstrativo e Dock.</p>
+<p><a href="https://gmanzattodev.github.io/GMOS-2.0/">Ver demo</a> · <a href="https://github.com/gmanzattodev/GMOS-2.0">Ver repositório</a></p>
+<details>
+  <summary>Ver GIF do bloqueio ao Dock</summary>
+  <p><img src="./assets/projetos/bloqueio-ao-dock.gif" width="580" alt="Sequência da demonstração do GM OS 2.0: tela de bloqueio, login, desktop e seleção de um atalho no Dock." /></p>
+</details>
+</td>
+</tr>
+</table>
+
+Outros projetos: [AgroNova](https://github.com/gmanzattodev/agro) · [EsportCars](https://github.com/gmanzattodev/EsportCars)
+
+<br>
+
 ## Tecnologias
 
 <p align="center"><img src="./assets/profile-nested-compact.svg" width="800" alt="Sobre mim: Giovani Manzatto, Front-End. Uso HTML, CSS, JavaScript e React; aprofundo GSAP, Linux e Node.js; quero aprender Python, C++, Cibersegurança, MQTT e ESP32." /></p>
@@ -37,45 +72,6 @@ Também estudo Linux e tenho interesse em explorar a integração entre interfac
 | **Evolução em Front-End** | React, responsividade, manipulação do DOM e animações com GSAP / ScrollTrigger |
 | **Ferramentas de trabalho e estudo** | Git, GitHub, VS Code e Linux |
 | **Estudos complementares** | Node.js, Python, C++, MQTT e ESP32 |
-
-<br>
-
-## Projetos em destaque
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="./assets/project-gmos.svg" width="400" alt="Ilustração de GM OS" />
-<h3>💻 GM OS</h3>
-<p>Portfólio interativo inspirado em um desktop, com janelas e aplicativos. Em desenvolvimento.</p>
-<p><sub><strong>React, JavaScript e CSS</strong></sub></p>
-<p><a href="https://github.com/gmanzattodev/GMOS"><img src="https://img.shields.io/badge/GM%20OS-252A34?style=for-the-badge" alt="GM OS" /></a></p>
-</td>
-<td width="50%" valign="top">
-<img src="./assets/project-photo.svg" width="400" alt="Ilustração de Site de fotografia" />
-<h3>📸 Site de fotografia</h3>
-<p>Apresentação de serviços e trabalhos fotográficos, com foco em experiência visual e responsividade. Em desenvolvimento.</p>
-<p><sub><strong>HTML, CSS e JavaScript</strong></sub></p>
-<p><a href="https://github.com/gmanzattodev/Marilia"><img src="https://img.shields.io/badge/Site%20de%20fotografia-252A34?style=for-the-badge" alt="Site de fotografia" /></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="./assets/project-agro.svg" width="400" alt="Ilustração de AgroNova" />
-<h3>🌱 AgroNova</h3>
-<p>Experiência interativa com um celular virtual e navegação entre conteúdos.</p>
-<p><sub><strong>HTML, CSS e JavaScript</strong></sub></p>
-<p><a href="https://github.com/gmanzattodev/agro"><img src="https://img.shields.io/badge/AgroNova-252A34?style=for-the-badge" alt="AgroNova" /></a></p>
-</td>
-<td width="50%" valign="top">
-<img src="./assets/project-cars.svg" width="400" alt="Ilustração de EsportCars" />
-<h3>🚗 EsportCars</h3>
-<p>Site sobre carros para praticar construção de layouts e efeitos visuais.</p>
-<p><sub><strong>HTML, CSS e JavaScript</strong></sub></p>
-<p><a href="https://github.com/gmanzattodev/EsportCars"><img src="https://img.shields.io/badge/EsportCars-252A34?style=for-the-badge" alt="EsportCars" /></a></p>
-</td>
-</tr>
-</table>
 
 <br>
 
